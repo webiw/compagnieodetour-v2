@@ -2201,6 +2201,12 @@ h3 { font-weight: 600; }
   .photo-band .button-row .btn { flex: 1 1 100%; }
 }
 
+/* Polaroïds : 5 x 212 px + marges = 1 196 px, défilement horizontal en dessous de 1 220 px */
+@media (max-width: 1220px) {
+  .polaroid-row { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .polaroid-row::-webkit-scrollbar { display: none; }
+}
+
 /* ==========================================================================
  * V2 - PAGES INTÉRIEURES (concaténé après v2.css par build.js)
  * ========================================================================== */
