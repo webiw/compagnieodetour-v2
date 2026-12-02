@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avant / après | Compagnie O’Détour</title>
+  <meta name="description" content="Les retours de Nolwenn et Lauren du 1er décembre 2026 et ce qui a changé sur le site, en images avant et après.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1B1B1F;
+      --soft: #56545E;
+      --line: #E7E7EC;
+      --tint: #F4F4F6;
+      --sun: #FFC93C;
+      --sun-tint: #FFF3CC;
+      --pink: #D9257A;
+      --ok-bg: #D9F2E7;
+      --ok: #1A6E4F;
+      --ask-bg: #FFEFC2;
+      --ask: #8A5000;
+      --wait-bg: #EFEFF3;
+      --wait: #3A3842;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #FFFFFF; color: var(--ink); font-family: Poppins, system-ui, sans-serif; font-size: 16px; line-height: 1.6; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+    a { color: inherit; }
+
+    .top { padding: 44px 0 36px; background: var(--tint); border-bottom: 1px solid var(--line); }
+    .kicker { margin: 0; color: var(--pink); font-family: Caveat, cursive; font-size: 1.7rem; line-height: 1; transform: rotate(-2deg); display: inline-block; }
+    h1 { margin: 10px 0 12px; font-size: clamp(1.8rem, 4.4vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em; }
+    .lead { max-width: 62ch; margin: 0; color: var(--soft); }
+    .counts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .badge { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
+    .badge.ok { background: var(--ok-bg); color: var(--ok); }
+    .badge.ask { background: var(--ask-bg); color: var(--ask); }
+    .badge.wait { background: var(--wait-bg); color: var(--wait); }
+    .btn { display: inline-block; margin-top: 22px; padding: 10px 22px; border-radius: 999px; background: var(--sun); color: var(--ink); font-weight: 600; text-decoration: none; }
+
+    .jeudi { margin-top: 32px; padding: 22px 24px; background: #FFFFFF; border: 2px dashed var(--ink); border-radius: 20px; }
+    .jeudi h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    .jeudi ol { margin: 0; padding-left: 1.3em; }
+    .jeudi li + li { margin-top: 4px; }
+    .jeudi a { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+    .group { padding: 44px 0 4px; }
+    .group > h2 { display: inline-block; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 4px solid var(--sun); font-size: 1.5rem; }
+    .item { padding: 26px 0 30px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+    .item.sub { margin-left: clamp(0px, 4vw, 48px); }
+    .item-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+    .num { flex: 0 0 auto; display: inline-grid; place-items: center; min-width: 34px; height: 34px; padding: 0 8px; border-radius: 999px; background: var(--sun); font-size: 0.9rem; font-weight: 700; }
+    .item h3 { flex: 1 1 280px; margin: 0; font-size: 1.15rem; line-height: 1.35; }
+    .item p { max-width: 78ch; margin: 12px 0 0; }
+    .note { padding: 10px 14px; background: var(--sun-tint); border-radius: 12px; }
+
+    .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; align-items: start; }
+    .compare.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .compare.one { grid-template-columns: minmax(0, 620px); }
+    .compare.stack { grid-template-columns: minmax(0, 1fr); }
+    figure { margin: 0; }
+    figcaption { margin-bottom: 6px; color: var(--soft); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    figcaption.after { color: var(--ok); }
+    figure a { display: block; overflow: hidden; background: var(--tint); border: 1px solid var(--line); border-radius: 12px; }
+    figure img { display: block; width: 100%; height: auto; }
+    .see { display: inline-block; margin-top: 14px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+    footer { padding: 40px 0 56px; color: var(--soft); font-size: 0.9rem; }
+
+    @media (max-width: 760px) {
+      .compare, .compare.three { grid-template-columns: minmax(0, 1fr); }
+      .item.sub { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Compagnie O’Détour</p>
+    <h1>Vos retours du 1<sup>er</sup>&nbsp;décembre, avant / après</h1>
+    <p class="lead">Chaque demande de votre mail, dans l’ordre, avec ce qui a changé sur le site. Cliquez sur une image pour l’ouvrir en grand.</p>
+    <div class="counts">
+      <span class="badge ok">15 demandes faites</span>
+      <span class="badge ask">1 question</span>
+      <span class="badge wait">2 en attente</span>
+    </div>
+    <a class="btn" href="../">Voir le site</a>
+
+    <div class="jeudi">
+      <h2>À voir ensemble jeudi</h2>
+      <ol>
+        <li><a href="#t1">La couleur des petits titres</a> (rose sur téléphone, rouge sur ordinateur)</li>
+        <li><a href="#t3">Les photos à prendre</a>, et si les affiches et les portraits sont concernés</li>
+        <li><a href="#t4">La photo de la chaise vide</a>, pas encore récupérée</li>
+        <li><a href="#t5">«&nbsp;dans le Morbihan&nbsp;»</a> sous «&nbsp;Osez le théâtre&nbsp;»&nbsp;: on garde&nbsp;?</li>
+        <li><a href="#t7">Auray</a>&nbsp;: titre de l’onglet, frise de l’équipe, adresse légale</li>
+        <li><a href="#t2">La salle des fêtes de Séné</a> dans la page Partenaires</li>
+        <li><a href="#t10">Les autres dates de l’agenda</a></li>
+        <li><a href="#t11a">«&nbsp;Écoles, centres de loisirs et crèches&nbsp;»</a>&nbsp;: bien rangé sous les ateliers de création collective&nbsp;?</li>
+        <li><a href="#t12">La frise «&nbsp;Notre histoire&nbsp;»</a> de la page Équipe</li>
+        <li><a href="#t16">Gaëtan Jehanno</a>&nbsp;: son rôle et l’orthographe de son prénom</li>
+      </ol>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===================== PARTOUT ===================== -->
+  <section class="group">
+    <h2>Partout</h2>
+
+    <article class="item" id="t1">
+      <div class="item-head">
+        <span class="num">1</span>
+        <h3>Les petits titres paraissent roses sur téléphone et rouges sur ordinateur</h3>
+        <span class="badge ask">Question</span>
+      </div>
+      <p>Rien n’a été changé. Ces petits titres manuscrits («&nbsp;en ce moment&nbsp;», «&nbsp;autour de nous&nbsp;»…) ont exactement la même couleur sur téléphone et sur ordinateur&nbsp;: c’est l’écran qui affiche ce rose framboise plus rose ou plus rouge, selon ses réglages.</p>
+      <p class="note"><strong>Pourquoi ce n’est pas tranché&nbsp;:</strong> votre mail dit «&nbsp;couleur OK&nbsp;». On garde ce rose, ou on choisit ensemble un rose qui reste bien rose sur tous les écrans&nbsp;?</p>
+    </article>
+
+    <article class="item" id="t2">
+      <div class="item-head">
+        <span class="num">2</span>
+        <h3>Retirer les ateliers adultes et Séné</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>L’atelier adultes («&nbsp;spectacle en juin à Séné&nbsp;») est retiré, ainsi que Séné partout où il était question des ateliers&nbsp;: titre de la page, billet n°1 de l’accueil, texte de présentation, encadré «&nbsp;Où nous trouver&nbsp;».</p>
+      <p class="note"><strong>Gardé&nbsp;:</strong> «&nbsp;Salle des fêtes de Séné&nbsp;» dans la liste des salles de la page Partenaires (vous y avez joué une fois). On la retire aussi&nbsp;?</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-ateliers-creneaux.jpg" target="_blank"><img src="img/avant-ateliers-creneaux.jpg" alt="Avant : trois ateliers, dont l’atelier adultes à Séné" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-actions-ateliers.jpg" target="_blank"><img src="img/apres-actions-ateliers.jpg" alt="Après : ateliers enfants et ados à Erdeven" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/actions-culturelles/#ateliers-de-creation-collective">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t3">
+      <div class="item-head">
+        <span class="num">3</span>
+        <h3>Retirer toutes les photos floues</h3>
+        <span class="badge wait">En attente de jeudi</span>
+      </div>
+      <p>Pas encore fait. Retirer toutes les photos maintenant laisserait des cadres vides sur tout le site (grandes photos des pages, polaroïds, cartes), alors que vous nous dites jeudi lesquelles prendre. On remplace tout d’un coup après la visio.</p>
+      <p class="note"><strong>À préciser jeudi&nbsp;:</strong> les affiches des spectacles et les portraits de Nolwenn et Lauren sont-ils concernés aussi&nbsp;?</p>
+    </article>
+  </section>
+
+  <!-- ===================== ACCUEIL ===================== -->
+  <section class="group">
+    <h2>Page d’accueil</h2>
+
+    <article class="item" id="t4">
+      <div class="item-head">
+        <span class="num">4</span>
+        <h3>Grande photo d’accueil&nbsp;: la chaise vide sur scène</h3>
+        <span class="badge wait">En attente de la photo</span>
+      </div>
+      <p>La photo n’est pas encore récupérée depuis le Drive. Elle remplace la photo actuelle dès réception (elle peut aussi arriver par mail).</p>
+      <div class="compare one">
+        <figure><figcaption>Photo actuelle</figcaption><a href="img/avant-accueil-bandeau.jpg" target="_blank"><img src="img/avant-accueil-bandeau.jpg" alt="Photo actuelle de l’accueil : Nono devant sa malle" loading="lazy"></a></figure>
+      </div>
+    </article>
+
+    <article class="item" id="t5">
+      <div class="item-head">
+        <span class="num">5</span>
+        <h3>Texte d’accroche</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>«&nbsp;Compagnie O’Détour&nbsp;» et «&nbsp;Osez le théâtre&nbsp;» sont gardés. Le texte dessous devient «&nbsp;Des spectacles, des actions culturelles et des prestations sur mesure.&nbsp;»</p>
+      <p class="note"><strong>À vérifier&nbsp;:</strong> la ligne jaune «&nbsp;dans le Morbihan&nbsp;» sous le titre est restée. On la retire si elle faisait partie du «&nbsp;texte&nbsp;» à remplacer.</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-accueil-bandeau.jpg" target="_blank"><img src="img/avant-accueil-bandeau.jpg" alt="Avant : ancien texte d’accroche" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-accueil-bandeau.jpg" target="_blank"><img src="img/apres-accueil-bandeau.jpg" alt="Après : nouveau texte d’accroche" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t6">
+      <div class="item-head">
+        <span class="num">6</span>
+        <h3>«&nbsp;Du théâtre vivant et ouvert à tous&nbsp;!&nbsp;» et votre texte</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Le titre «&nbsp;Du théâtre, avec un petit détour&nbsp;» est remplacé, et votre texte de présentation est repris mot pour mot (seuls les accents et l’apostrophe de O’Détour sont corrigés).</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-accueil-intro.jpg" target="_blank"><img src="img/avant-accueil-intro.jpg" alt="Avant : Du théâtre, avec un petit détour" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-accueil-intro.jpg" target="_blank"><img src="img/apres-accueil-intro.jpg" alt="Après : Du théâtre vivant et ouvert à tous" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t7">
+      <div class="item-head">
+        <span class="num">7</span>
+        <h3>«&nbsp;Basée à Auray&nbsp;» devient «&nbsp;basée dans le Morbihan&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Changé dans le pied de page (visible sur toutes les pages) et dans la description du site pour Google. La phrase «&nbsp;Installée à Auray&nbsp;» de l’accueil est partie avec votre nouveau texte.</p>
+      <p class="note"><strong>Auray reste à 3 endroits&nbsp;:</strong> le titre de l’onglet du navigateur («&nbsp;Théâtre dans le Morbihan (Auray)&nbsp;»), l’adresse légale (bas du pied de page et mentions légales), la frise de l’équipe («&nbsp;2022&nbsp;: la compagnie s’installe à Auray&nbsp;»). On les change aussi&nbsp;?</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-pied-de-page.jpg" target="_blank"><img src="img/avant-pied-de-page.jpg" alt="Avant : pied de page, basée à Auray" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-pied-de-page.jpg" target="_blank"><img src="img/apres-pied-de-page.jpg" alt="Après : pied de page, basée dans le Morbihan" loading="lazy"></a></figure>
+      </div>
+    </article>
+
+    <article class="item" id="t8">
+      <div class="item-head">
+        <span class="num">8</span>
+        <h3>La critique du bas de l’accueil va dans Spectacles et Presse</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Retirée de l’accueil. Cet avis de parent (BilletRéduc) était déjà sur la fiche de Nono, dans «&nbsp;Ils en parlent&nbsp;» (onglet Spectacles). Sur la page Presse, l’extrait de ce même avis contient maintenant aussi la phrase «&nbsp;La comédienne est solaire et joue avec le public&nbsp;».</p>
+      <div class="compare three">
+        <figure><figcaption>Avant, sur l’accueil</figcaption><a href="img/avant-accueil-critique.jpg" target="_blank"><img src="img/avant-accueil-critique.jpg" alt="Avant : la critique en bas de l’accueil" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, fiche Nono</figcaption><a href="img/apres-nono-critiques.jpg" target="_blank"><img src="img/apres-nono-critiques.jpg" alt="Après : la critique sur la fiche de Nono" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, page Presse</figcaption><a href="img/apres-presse-avis.jpg" target="_blank"><img src="img/apres-presse-avis.jpg" alt="Après : la critique sur la page Presse" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../presse/">Voir la page Presse →</a>
+    </article>
+
+    <article class="item" id="t9">
+      <div class="item-head">
+        <span class="num">9</span>
+        <h3>«&nbsp;Six façons de jouer avec nous&nbsp;», sans la phrase «&nbsp;Pour les enfants, les écoles…&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>La phrase est retirée. Le billet n°1 s’appelle maintenant «&nbsp;Ateliers de création collective&nbsp;» (enfants et ados, à Erdeven), et chaque billet mène à sa page dans «&nbsp;Nos prestations&nbsp;».</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-accueil-six-facons.jpg" target="_blank"><img src="img/avant-accueil-six-facons.jpg" alt="Avant : six façons de jouer avec nous" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-accueil-six-facons.jpg" target="_blank"><img src="img/apres-accueil-six-facons.jpg" alt="Après : six façons de jouer avec nous" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../">Voir sur le site →</a>
+    </article>
+  </section>
+
+  <!-- ===================== ONGLETS ===================== -->
+  <section class="group">
+    <h2>Les onglets</h2>
+
+    <article class="item" id="t10">
+      <div class="item-head">
+        <span class="num">10</span>
+        <h3>Nouvel onglet Agenda</h3>
+        <span class="badge ok">Fait, dates à compléter</span>
+      </div>
+      <p>Ajouté dans le menu, juste après Spectacles. Seule date à venir connue&nbsp;: Les Coquillettes Quantiques, le 17 mai 2027 à La Passerelle (Theix-Noyalo).</p>
+      <p class="note"><strong>Pour le compléter&nbsp;:</strong> envoyez les autres dates (spectacle, lieu, ville, jour et heure) et on les ajoute.</p>
+      <div class="compare stack">
+        <figure><figcaption>Avant, le menu</figcaption><a href="img/avant-menu.jpg" target="_blank"><img src="img/avant-menu.jpg" alt="Avant : le menu" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, le menu</figcaption><a href="img/apres-menu.jpg" target="_blank"><img src="img/apres-menu.jpg" alt="Après : le menu avec Agenda et Nos prestations" loading="lazy"></a></figure>
+      </div>
+      <div class="compare">
+        <figure><figcaption class="after">Après, la page Agenda</figcaption><a href="img/apres-agenda.jpg" target="_blank"><img src="img/apres-agenda.jpg" alt="Après : la page Agenda" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, le menu sur téléphone</figcaption><a href="img/apres-menu-mobile.jpg" target="_blank"><img src="img/apres-menu-mobile.jpg" alt="Après : le menu sur téléphone avec Agenda et Nos prestations" loading="lazy" style="max-width:300px"></a></figure>
+      </div>
+      <a class="see" href="../agenda/">Voir la page Agenda →</a>
+    </article>
+
+    <article class="item" id="t11">
+      <div class="item-head">
+        <span class="num">11</span>
+        <h3>Ateliers et Services regroupés dans un seul onglet «&nbsp;Nos prestations&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Un seul onglet, avec un menu déroulant et une page par sous-onglet&nbsp;: Nos actions culturelles, Événements immersifs, Simulation santé, Mise en scène. Une page «&nbsp;Toutes nos prestations&nbsp;» les présente. Les anciennes adresses des pages Ateliers et Services mènent aux nouvelles pages.</p>
+      <div class="compare">
+        <figure><figcaption>Avant, page Ateliers</figcaption><a href="img/avant-ateliers-haut.jpg" target="_blank"><img src="img/avant-ateliers-haut.jpg" alt="Avant : la page Ateliers" loading="lazy"></a></figure>
+        <figure><figcaption>Avant, page Services</figcaption><a href="img/avant-services-haut.jpg" target="_blank"><img src="img/avant-services-haut.jpg" alt="Avant : la page Services" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, le menu Nos prestations</figcaption><a href="img/apres-menu-prestations.jpg" target="_blank"><img src="img/apres-menu-prestations.jpg" alt="Après : le menu déroulant Nos prestations" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, Toutes nos prestations</figcaption><a href="img/apres-prestations-haut.jpg" target="_blank"><img src="img/apres-prestations-haut.jpg" alt="Après : la page Nos prestations" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/">Voir sur le site →</a>
+    </article>
+
+    <article class="item sub" id="t11a">
+      <div class="item-head">
+        <span class="num">A</span>
+        <h3>Nos actions culturelles</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Deux sous-onglets en haut de la page&nbsp;: «&nbsp;Parle en confiance&nbsp;!&nbsp;» avec son affiche, puis «&nbsp;Ateliers de création collective&nbsp;», le nouveau nom des ateliers enfants et ados.</p>
+      <p class="note"><strong>À confirmer&nbsp;:</strong> la partie «&nbsp;Écoles, centres de loisirs et crèches&nbsp;» (projets de classe, centre de loisirs d’Erdeven) est rangée sous les ateliers de création collective.</p>
+      <div class="compare">
+        <figure><figcaption class="after">Après, haut de page</figcaption><a href="img/apres-actions-haut.jpg" target="_blank"><img src="img/apres-actions-haut.jpg" alt="Après : la page Nos actions culturelles" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, Parle en confiance</figcaption><a href="img/apres-actions-parle-en-confiance.jpg" target="_blank"><img src="img/apres-actions-parle-en-confiance.jpg" alt="Après : Parle en confiance avec son affiche" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/actions-culturelles/">Voir sur le site →</a>
+    </article>
+
+    <article class="item sub" id="t11b">
+      <div class="item-head">
+        <span class="num">B</span>
+        <h3>Événements immersifs</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Deux sous-onglets&nbsp;: «&nbsp;Prestations théâtrales sur mesure&nbsp;», avec votre texte (commune, école, entreprise), puis «&nbsp;Ils nous ont fait confiance&nbsp;»&nbsp;: Erd’évènement Vôtre et La Forêt de l’horreur à Halloween, avec leur logo.</p>
+      <div class="compare">
+        <figure><figcaption class="after">Après, prestations sur mesure</figcaption><a href="img/apres-evenements-sur-mesure.jpg" target="_blank"><img src="img/apres-evenements-sur-mesure.jpg" alt="Après : prestations théâtrales sur mesure" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, ils nous ont fait confiance</figcaption><a href="img/apres-evenements-confiance.jpg" target="_blank"><img src="img/apres-evenements-confiance.jpg" alt="Après : Erd’évènement Vôtre et Halloween" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/evenements-immersifs/">Voir sur le site →</a>
+    </article>
+
+    <article class="item sub" id="t11c">
+      <div class="item-head">
+        <span class="num">C</span>
+        <h3>Simulation santé</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Le bloc de l’ancienne page Services a sa propre page, avec la plaquette PDF et le numéro de Lauren.</p>
+      <div class="compare one">
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-simulation.jpg" target="_blank"><img src="img/apres-simulation.jpg" alt="Après : la page Simulation en santé" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/simulation-sante/">Voir sur le site →</a>
+    </article>
+
+    <article class="item sub" id="t11d">
+      <div class="item-head">
+        <span class="num">D</span>
+        <h3>Mise en scène</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Une page dédiée, avec votre phrase en tête&nbsp;: «&nbsp;La compagnie développe la mise en scène pour les troupes et les collectivités.&nbsp;» L’ancien titre était «&nbsp;Mise en scène et théâtre forum&nbsp;»&nbsp;; «&nbsp;théâtre forum&nbsp;» reste sur le billet n°6 de l’accueil.</p>
+      <div class="compare one">
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-mise-en-scene.jpg" target="_blank"><img src="img/apres-mise-en-scene.jpg" alt="Après : la page Mise en scène" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../prestations/mise-en-scene/">Voir sur le site →</a>
+    </article>
+  </section>
+
+  <!-- ===================== SPECTACLES ===================== -->
+  <section class="group">
+    <h2>L’onglet Spectacles</h2>
+
+    <article class="item" id="t12">
+      <div class="item-head">
+        <span class="num">12</span>
+        <h3>Retirer «&nbsp;Depuis 2015, ils ont fait notre histoire&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>La partie est retirée de la page Spectacles.</p>
+      <p class="note"><strong>Gardé&nbsp;:</strong> la frise «&nbsp;Notre histoire&nbsp;» de la page Équipe (de 2015 à 2026). On la retire aussi&nbsp;?</p>
+      <div class="compare">
+        <figure><figcaption>Avant, la partie retirée</figcaption><a href="img/avant-spectacles-histoire.jpg" target="_blank"><img src="img/avant-spectacles-histoire.jpg" alt="Avant : Ils ont fait notre histoire" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, la page entière</figcaption><a href="img/apres-spectacles-page.jpg" target="_blank"><img src="img/apres-spectacles-page.jpg" alt="Après : la page Spectacles entière" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../spectacles/">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t13">
+      <div class="item-head">
+        <span class="num">13</span>
+        <h3>Toujours l’affiche en premier, puis les photos et les critiques</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Sur les fiches de Nono et des Coquillettes, la grande photo du haut est retirée&nbsp;: on arrive directement sur l’affiche, avec la présentation du spectacle à côté. Dessous viennent les photos et les critiques (Nono), le teaser et les dates (Coquillettes). Sur l’accueil et la page Spectacles, Nono est lui aussi présenté par son affiche.</p>
+      <div class="compare">
+        <figure><figcaption>Avant, Nono</figcaption><a href="img/avant-nono-haut.jpg" target="_blank"><img src="img/avant-nono-haut.jpg" alt="Avant : la fiche de Nono commence par une photo" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, Nono</figcaption><a href="img/apres-nono-haut.jpg" target="_blank"><img src="img/apres-nono-haut.jpg" alt="Après : la fiche de Nono commence par l’affiche" loading="lazy"></a></figure>
+        <figure><figcaption>Avant, Coquillettes</figcaption><a href="img/avant-coquillettes-haut.jpg" target="_blank"><img src="img/avant-coquillettes-haut.jpg" alt="Avant : la fiche des Coquillettes commence par une photo" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après, Coquillettes</figcaption><a href="img/apres-coquillettes-haut.jpg" target="_blank"><img src="img/apres-coquillettes-haut.jpg" alt="Après : la fiche des Coquillettes commence par l’affiche" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../spectacles/nono-et-la-valise-a-malice/">Voir la fiche de Nono →</a>
+    </article>
+
+    <article class="item" id="t14">
+      <div class="item-head">
+        <span class="num">14</span>
+        <h3>Nono&nbsp;: retirer «&nbsp;Que cache la valise de Nono&nbsp;?&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Le titre est retiré, le texte de présentation reste à côté de l’affiche.</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-nono-presentation.jpg" target="_blank"><img src="img/avant-nono-presentation.jpg" alt="Avant : le titre Que cache la valise de Nono" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-nono-presentation.jpg" target="_blank"><img src="img/apres-nono-presentation.jpg" alt="Après : la présentation de Nono sans ce titre" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../spectacles/nono-et-la-valise-a-malice/">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t15">
+      <div class="item-head">
+        <span class="num">15</span>
+        <h3>L’affiche des Coquillettes est de travers</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Elle était penchée exprès, comme une photo posée. Elle est maintenant droite, comme toutes les affiches (Nono, Parle en confiance).</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-coquillettes-affiche.jpg" target="_blank"><img src="img/avant-coquillettes-affiche.jpg" alt="Avant : l’affiche des Coquillettes penchée" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-coquillettes-affiche.jpg" target="_blank"><img src="img/apres-coquillettes-affiche.jpg" alt="Après : l’affiche des Coquillettes droite" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../spectacles/les-coquillettes-quantiques/">Voir sur le site →</a>
+    </article>
+  </section>
+
+  <!-- ===================== ÉQUIPE ===================== -->
+  <section class="group">
+    <h2>L’onglet Équipe</h2>
+
+    <article class="item" id="t16">
+      <div class="item-head">
+        <span class="num">16</span>
+        <h3>Nolwenn et Lauren, puis les complices, puis le bureau</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Dans l’ordre&nbsp;: Nolwenn et Lauren, puis les complices Justine Guichen, Gaëtan Jehanno et Gaëlle Pinheiro, puis le bureau (Ghalya Gabelus et Christine Le Goff). Retirés de la page&nbsp;: Guillaume Nozach, Alexandre Gicquel, Vinh Giang Vo Van, Xavier Prêtre, Hugo, Pedro Junior et Guillaume Ménant (ils restent cités dans les crédits des spectacles).</p>
+      <p class="note"><strong>Il nous manque&nbsp;:</strong> le rôle de Gaëtan Jehanno, et l’orthographe exacte de son prénom (Gaëtan ou Gaetan&nbsp;?).</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-equipe-complices.jpg" target="_blank"><img src="img/avant-equipe-complices.jpg" alt="Avant : le bureau et onze complices" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-equipe-complices.jpg" target="_blank"><img src="img/apres-equipe-complices.jpg" alt="Après : les trois complices, puis le bureau" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../equipe/">Voir sur le site →</a>
+    </article>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="group">
+    <h2>L’onglet Nous contacter</h2>
+
+    <article class="item" id="t17">
+      <div class="item-head">
+        <span class="num">17</span>
+        <h3>Retirer les objets proposés dans le formulaire</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>La liste «&nbsp;Objet de votre demande&nbsp;» (Atelier, Spectacle, Presse, Autre) est retirée du formulaire. La page Confidentialité a été mise à jour en conséquence.</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-contact-formulaire.jpg" target="_blank"><img src="img/avant-contact-formulaire.jpg" alt="Avant : le formulaire avec la liste des objets" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-contact-formulaire.jpg" target="_blank"><img src="img/apres-contact-formulaire.jpg" alt="Après : le formulaire sans la liste des objets" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../contact/">Voir sur le site →</a>
+    </article>
+
+    <article class="item" id="t18">
+      <div class="item-head">
+        <span class="num">18</span>
+        <h3>«&nbsp;Où nous trouver&nbsp;»</h3>
+        <span class="badge ok">Fait</span>
+      </div>
+      <p>Nouveau texte&nbsp;: «&nbsp;Basée dans le Morbihan, nous intervenons sur toute la Bretagne et les régions voisines, l’international, la Lune… 😊&nbsp;»</p>
+      <div class="compare">
+        <figure><figcaption>Avant</figcaption><a href="img/avant-contact-ou-nous-trouver.jpg" target="_blank"><img src="img/avant-contact-ou-nous-trouver.jpg" alt="Avant : Basée à Auray" loading="lazy"></a></figure>
+        <figure><figcaption class="after">Après</figcaption><a href="img/apres-contact-ou-nous-trouver.jpg" target="_blank"><img src="img/apres-contact-ou-nous-trouver.jpg" alt="Après : Basée dans le Morbihan, nous intervenons sur toute la Bretagne" loading="lazy"></a></figure>
+      </div>
+      <a class="see" href="../contact/">Voir sur le site →</a>
+    </article>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Page de travail du 2 décembre 2026, non référencée par Google. La version précédente du site est sauvegardée.</p>
+  </div>
+</footer>
+
+</body>
+</html>

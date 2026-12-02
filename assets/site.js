@@ -143,7 +143,7 @@
         `E-mail : ${data.email || ""}`,
         `Téléphone : ${data.telephone || "Non renseigné"}`,
         `Structure / Commune : ${data.structure || "Non renseignée"}`,
-        `Sujet : ${data.sujet || ""}`
+        ...(data.sujet ? [`Sujet : ${data.sujet}`] : [])
       ].join("\n");
       return `mailto:cieodetour@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }

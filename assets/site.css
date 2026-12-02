@@ -2239,6 +2239,25 @@ h3 { font-weight: 600; }
 .subnav a:hover { border-color: var(--rose); color: var(--rose); }
 .subnav a.active { background: var(--rose); border-color: var(--rose); color: #FFFFFF; font-weight: 600; }
 
+/* Fiche spectacle : l’affiche et la présentation en premier (retours du 01/12/2026) */
+.v2-section.show-intro { padding-top: clamp(40px, 6vw, 64px); }
+.show-intro .split-text .hero-hand { margin-bottom: 4px; color: var(--rose-ink); font-size: clamp(1.5rem, 2.2vw, 1.85rem); transform: rotate(-2deg); }
+.show-intro h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); line-height: 1.05; letter-spacing: -0.025em; }
+.show-intro .show-sub { margin-top: 12px; color: var(--ink); font-size: 1.15rem; }
+.show-intro .chips { justify-content: flex-start; margin: 16px 0 22px; }
+.show-intro .split-text h2 { margin-top: 8px; font-size: clamp(1.3rem, 2vw, 1.6rem); }
+
+/* Sous-onglets d’une page (Nos actions culturelles, Événements immersifs) */
+.v2-section.has-subtabs { padding-top: clamp(28px, 4vw, 40px); }
+.subtabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: clamp(40px, 6vw, 64px); }
+.subtabs a { padding: 7px 16px; border-radius: 999px; background: var(--rose-tint); color: var(--ink); font-size: 0.9rem; font-weight: 600; transition: background-color 0.16s ease; }
+.subtabs a:hover { background: var(--sun-tint); }
+
+/* Logo d’un partenaire dans un bloc texte, note de l’agenda */
+.trust-logo { display: block; width: 190px; height: auto; margin-top: 22px; }
+.agenda-note { margin-top: 28px; color: var(--ink-soft); text-align: center; }
+.agenda-note a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+
 /* Blocs image + texte */
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 5vw, 76px); align-items: center; }
 .split.is-reverse .split-media { order: 2; }
@@ -2246,8 +2265,7 @@ h3 { font-weight: 600; }
 .split-media .lightbox-trigger { overflow: hidden; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
 .split-media .lightbox-trigger img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .split-media.is-poster { width: 100%; max-width: 440px; justify-self: center; }
-.split-media.is-poster .lightbox-trigger { padding: 12px; background: #FFFFFF; transform: rotate(-2deg); transition: transform 0.22s ease; }
-.split-media.is-poster .lightbox-trigger:hover { transform: rotate(0deg); }
+.split-media.is-poster .lightbox-trigger { padding: 12px; background: #FFFFFF; } /* affiche droite (retours du 01/12/2026) */
 .split-media.is-poster .lightbox-trigger img { aspect-ratio: auto; object-fit: contain; border-radius: 10px; }
 .split-text h2 { margin-bottom: 14px; }
 .split-text p { color: var(--ink-soft); font-size: 1.05rem; }
@@ -2331,7 +2349,9 @@ h3 { font-weight: 600; }
 .person-more .prose p + p { margin-top: 10px; }
 
 .mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.mini-card { padding: 22px; background: #FFFFFF; border: 2px dashed #3A3A42; border-radius: var(--radius-lg); text-align: center; }
+.mini-grid.is-two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 66%; margin-inline: auto; }
+.mini-head { margin-top: clamp(44px, 6vw, 64px); }
+.mini-card { display: flex; flex-direction: column; justify-content: center; padding: 22px; background: #FFFFFF; border: 2px dashed #3A3A42; border-radius: var(--radius-lg); text-align: center; }
 .mini-card span { display: block; color: var(--rose); font-size: 0.88rem; font-weight: 600; }
 .mini-card h3 { margin-top: 4px; font-size: 1.15rem; }
 .people-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 30px; }
@@ -2405,7 +2425,8 @@ h3 { font-weight: 600; }
   .split.is-reverse .split-media { order: 0; }
   .split-media.is-poster { max-width: 300px; }
   .split-media:not(.is-poster) .lightbox-trigger img { aspect-ratio: 4 / 3; }
-  .quote-grid, .quote-grid.is-two, .archive-grid, .press-grid, .slot-grid, .date-grid, .duo-grid, .person-grid, .mini-grid { grid-template-columns: 1fr; }
+  .quote-grid, .quote-grid.is-two, .archive-grid, .press-grid, .slot-grid, .date-grid, .duo-grid, .person-grid, .mini-grid, .mini-grid.is-two { grid-template-columns: 1fr; }
+  .mini-grid.is-two { max-width: none; }
   .quote-grid { gap: 34px; }
   .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .photo-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
